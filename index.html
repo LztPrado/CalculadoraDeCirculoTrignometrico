@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Círculo Trigonométrico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Círculo Trigonométrico</h2>
+
+    <label>Digite o valor:</label>
+    <input type="text" id="valor" placeholder="Ex: 60 ou 4/3">
+
+    <label>Unidade:</label>
+    <select id="tipoEntrada">
+      <option value="Angulo">Graus</option>
+      <option value="PiRad">Radiano (em múltiplos de π)</option>
+    </select>
+
+    <label>Função:</label>
+    <select id="funcao">
+      <option value="seno">Seno</option>
+      <option value="cos">Cosseno</option>
+    </select>
+
+    <button onclick="executar()">Calcular</button>
+
+    <p id="resultado"></p>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
